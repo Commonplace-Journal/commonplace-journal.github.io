@@ -1,6 +1,95 @@
 /* Public, approved commonplace entries. Keep drafts in ChatGPT, not here. */
 window.COMMONPLACE_QUOTES = [
   {
+    "id": "christians-are-a-remembering-people",
+    "title": "Christians Are a Remembering People",
+    "author": "Kevin DeYoung",
+    "authorSort": "DeYoung, Kevin",
+    "book": "Church History for Everyone: The Story of Christianity from the Fall of Jerusalem to the Dawn of the Reformation",
+    "source": "",
+    "subjects": [
+      "Church History",
+      "Remembrance",
+      "Covenant",
+      "Christian Worship",
+      "Redemptive History",
+      "Historical Theology"
+    ],
+    "scripture": [
+      "Exodus 2:24",
+      "Exodus 13:3",
+      "Numbers 11:4–5",
+      "Deuteronomy 7:17–18",
+      "Deuteronomy 24:9",
+      "Deuteronomy 32:7",
+      "Psalm 106:7",
+      "Acts 7",
+      "1 Corinthians 10:6",
+      "Hebrews 11",
+      "Hebrews 13:7"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "There is no Christianity apart from history."
+      },
+      {
+        "type": "paragraph",
+        "text": "Think about our weekly worship services. They are steeped in history. We read from an ancient book. We sing old songs. We recite confessions and creeds written centuries ago. We repeat rituals that began before the Roman Empire fell."
+      },
+      {
+        "type": "paragraph",
+        "text": "Think about our salvation. We hope in a host of historical facts: Israel’s redemption from Egypt; Israel’s return from exile in Babylon; and, supremely, Jesus’s birth, life, death, resurrection, and ascension. The gospel includes historical fact (Jesus died) plus theological interpretation (for our sins). There is no true Christianity that is not rooted in history and announces to the world the good news that took place in history."
+      },
+      {
+        "type": "paragraph",
+        "text": "Think also about the Bible itself. In the pages of Scripture, God’s people are constantly called to remember their past:"
+      },
+      {
+        "type": "scripture",
+        "text": "Then Moses said to the people, “Remember this day in which you came out from Egypt, out of the house of slavery, for by a strong hand the Lord brought you out from this place.”",
+        "reference": "(Ex. 13:3)"
+      },
+      {
+        "type": "scripture",
+        "text": "If you say in your heart, “These nations are greater than I. How can I dispossess them?” you shall not be afraid of them but you shall remember what the Lord your God did to Pharaoh and to all Egypt.",
+        "reference": "(Deut. 7:17–18)"
+      },
+      {
+        "type": "scripture",
+        "text": "Remember the days of old; consider the years of many generations; ask your father, and he will show you, your elders and they will tell you.",
+        "reference": "(Deut. 32:7)"
+      },
+      {
+        "type": "paragraph",
+        "text": "The word remember in these passages is about more than mere mental recollection. Remember is a covenantal word (Ex. 2:24). It speaks of the God who remembers and of a people who should not forget."
+      },
+      {
+        "type": "paragraph",
+        "text": "History is supposed to be a source of encouragement for God’s people. The author of Hebrews tells us, “Remember your leaders, those who spoke to you the word of God. Consider the outcome of their way of life, and imitate their faith” (Heb. 13:7). Similarly, history is supposed to be a source of warning. “Remember what the Lord your God did to Miriam on the way as you came out of Egypt,” Moses warned the people (Deut. 24:9). Paul told the Corinthians that God’s actions toward his rebellious people in the Old Testament “took place as examples for us, that we might not desire evil as they did” (1 Cor. 10:6)."
+      },
+      {
+        "type": "paragraph",
+        "text": "We go astray when we forget the mighty deeds of God’s love and power in the past."
+      },
+      {
+        "type": "scripture",
+        "text": "Our fathers, when they were in Egypt,\ndid not consider your wondrous works;\nthey did not remember the abundance of your steadfast love,\nbut rebelled by the sea, at the Red Sea.",
+        "reference": "(Ps. 106:7)"
+      },
+      {
+        "type": "paragraph",
+        "text": "We also go astray by remembering the wrong things. “Now the rabble that was among them had a strong craving. And the people of Israel also wept again and said, ‘Oh that we had meat to eat! We remember the fish we ate in Egypt that cost nothing, the cucumbers, the melons, the leeks, the onions, and the garlic’” (Num. 11:4–5). Instead of remembering God’s steadfast love, the Israelites remembered vegetables! No wonder they faltered on their way to the promised land."
+      },
+      {
+        "type": "paragraph",
+        "text": "Christians are a remembering people. Over and over, the Bible shows us (and tells us) how important it is to know our history. Stephen’s sermon in Acts 7 is a recounting of all the times God’s people were wayward in the past. Hebrews 11, on the other hand, is a recounting of the men and women who lived by faith according to God’s promises in the past. We need to know both parts of our history—the courage and the cowardice, the triumphs and the tragedies, the faithfulness and the failures. And that means we need to know the story of the church."
+      }
+    ],
+    "sample": false,
+    "status": "published"
+  },
+  {
     "id": "the-humble-poverty-of-christ",
     "title": "The Humble Poverty of Christ",
     "author": "J.C. Ryle",
