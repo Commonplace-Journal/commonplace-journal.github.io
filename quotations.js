@@ -1,6 +1,69 @@
 /* Public, approved commonplace entries. Keep drafts in ChatGPT, not here. */
 window.COMMONPLACE_QUOTES = [
   {
+    "id": "the-humble-poverty-of-christ",
+    "title": "The Humble Poverty of Christ",
+    "author": "J.C. Ryle",
+    "authorSort": "Ryle, J.C.",
+    "book": "Expository Thoughts on the Gospel of Mark",
+    "source": "Mark 11:1-11",
+    "subjects": [
+      "Humility",
+      "Poverty of Christ",
+      "Person of Christ",
+      "Divine and Human Natures",
+      "Incarnation",
+      "Triumphal Entry"
+    ],
+    "scripture": [
+      "Mark 11:1–11"
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Observe in this passage (Mark 11:1-11), the voluntary poverty which our Lord underwent, when He was upon earth. How did He enter Jerusalem when He came to it on this remarkable occasion? Did He come in a royal chariot, with horses, soldiers, and a retinue around Him, like the kings of this world? We are told nothing of the kind. We read that He borrowed the colt of a donkey for the occasion, and sat upon the garments of His disciples for lack of a saddle."
+      },
+      {
+        "type": "paragraph",
+        "text": "This was in perfect keeping with all the tenor of His ministry. He never had any of the riches of this world."
+      },
+      {
+        "type": "paragraph",
+        "text": "When He crossed the sea of Galilee, it was in a borrowed boat."
+      },
+      {
+        "type": "paragraph",
+        "text": "When He rode into the holy city, it was on a borrowed beast."
+      },
+      {
+        "type": "paragraph",
+        "text": "When He was buried, it was in a borrowed tomb."
+      },
+      {
+        "type": "paragraph",
+        "text": "We have in this simple fact, an instance of that marvelous union of weakness and power, riches and poverty, the godhead and the manhood, which may be so often traced in the history of our blessed Lord. Who that reads the Gospels carefully can fail to observe, that He who could feed thousands with a few loaves, was Himself sometimes hungry—and He who could heal the sick and infirm, was Himself sometimes weary—that He who could cast out devils with a word, was Himself tempted--and He who could raise the dead, could Himself submit to die?"
+      },
+      {
+        "type": "paragraph",
+        "text": "We see the very same thing in the passage before us. We see the power of our Lord in His bending the wills of a vast multitude to conduct Him into Jerusalem in triumph. We see the poverty of our Lord in His borrowing a donkey to carry Him when He made His triumphal entry. It is all wonderful, but there is a fitness in it all. It is appropriate and right that we should never forget the union of the divine and human natures in our Lord’s person."
+      },
+      {
+        "type": "paragraph",
+        "text": "If we saw His divine acts only, we might forget that He was man."
+      },
+      {
+        "type": "paragraph",
+        "text": "If we saw His seasons of poverty and weakness only, we might forget that He was God."
+      },
+      {
+        "type": "paragraph",
+        "text": "But we are intended to see in Jesus divine strength and human weakness united in one person. We cannot explain the mystery; but we may take comfort in the thought, “this is our Savior, this is our Christ--one able to sympathize, because He is man, but one Almighty to save, because He is God.”"
+      }
+    ],
+    "sample": false,
+    "status": "published"
+  },
+  {
     "id": "the-thankful-spirit",
     "title": "The Thankful Spirit",
     "author": "Thomas Watson",
